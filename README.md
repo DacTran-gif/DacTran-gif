@@ -54,11 +54,15 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="39%" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DacTran-gif&layout=compact">
-  <img width="58%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=DacTran-gif&show_icons=true">
+  <picture>
+    <source media="(max-width: 710px)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=DacTran-gif&card_width=463">
+    <img height="182" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DacTran-gif&card_width=320"></picture>&#x3000;<img height="182" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=DacTran-gif&show_icons=true&line_height=27">
 </p>
 <p align="center">
-  <img width="65%" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=DacTran-gif">
+  <picture>
+    <source media="(max-width: 710px)" srcset="https://streak-stats.demolab.com/?user=DacTran-gif">
+    <img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=DacTran-gif&card_width=711">
+  </picture>
 </p>
 
 ---
