@@ -64,4 +64,5 @@
 ---
 
 <h3 align="center">💡 Turning data into actionable business insights.</h3>
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:082F67,100:2588DE&height=120&section=footer">
+<img width="100%" src="./assets/can-tho.svg" alt="Cần Thơ Bridge at sunset over the Hậu River, with a fruit boat inspired by Cái Răng floating market">
+<p align="center"><em>Born and raised in Cần Thơ, in the heart of Vietnam’s Mekong Delta.</em></p>
