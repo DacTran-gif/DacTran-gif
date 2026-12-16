@@ -1,8 +1,9 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:082F67,100:2588DE&height=185&section=header&text=Maxwell%20Tran&fontColor=FFFFFF&fontSize=52&fontAlignY=36&desc=BUSINESS%20ANALYSIS%20%20%2F%20%20DIGITAL%20MARKETING&descSize=15&descAlignY=57" alt="Maxwell Tran">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:082F67,100:2588DE&height=185&section=header&text=Maxwell%20Tran&fontColor=FFFFFF&fontSize=52&fontAlignY=36&desc=BUSINESS%20ANALYSIS%20%20%2F%20%20DIGITAL%20MARKETING&descSize=15&descAlignY=57&animation=fadeIn" alt="Maxwell Tran">
 </p>
 
 <h1 align="center">Hi, I'm Tran Dang Minh Dac 👋</h1>
+<p align="center"><img width="540" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1800&color=2784DA&center=true&vCenter=true&width=540&lines=Exploring+Python%2C+R+and+SQL;Analyzing+customer+journeys;Turning+data+into+business+insights" alt="Exploring Python, R and SQL for marketing analytics"></p>
 <h3 align="center">Aspiring Business Analyst | GMBA Candidate | Digital Marketing</h3>
 <p align="center">🎓 FPT University | Tunghai University</p>
 
@@ -17,6 +18,8 @@
 
 ## 👨‍💻 About Me
 
+<img align="right" width="40%" src="./assets/marketing.svg" alt="Animated example of a marketing dashboard using sample data">
+
 - 🎓 Currently pursuing a **Global MBA at Tunghai University, Taiwan** 🇹🇼
 - 📚 Background in **Digital Marketing at FPT University, Vietnam** 🇻🇳
 - 🎯 Aspiring **Business Analyst** interested in marketing analytics
@@ -24,6 +27,8 @@
 - 🗄️ Studied **SQL fundamentals with MySQL**
 - 🤖 Exploring AI-assisted coding and automation
 - 📫 Contact me at [dactran2405@gmail.com](mailto:dactran2405@gmail.com)
+
+<br clear="right">
 
 ## 🛠️ Languages and Tools
 
