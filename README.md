@@ -20,8 +20,8 @@
 
 <img align="right" width="32%" src="./assets/marketing.svg" alt="Animated example of a marketing dashboard using sample data">
 
-🎓 Currently pursuing a **Global MBA at Tunghai University, Taiwan** 🇹🇼<br><br>
-📚 Background in **Digital Marketing at FPT University, Vietnam** 🇻🇳<br><br>
+🎓 Currently pursuing a **Global MBA at Tunghai University, Taiwan** <img src="./assets/flag-tw.svg" width="21" height="14" alt="Flag of Taiwan"><br><br>
+📚 Background in **Digital Marketing at FPT University, Vietnam** <img src="./assets/flag-vn.svg" width="21" height="14" alt="Flag of Vietnam"><br><br>
 👨‍💻 All of my projects are available at [GitHub](https://github.com/DacTran-gif?tab=repositories)<br><br>
 📫 Contact me at [dactran2405@gmail.com](mailto:dactran2405@gmail.com)
 <br clear="right">
@@ -71,10 +71,10 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/DacTran-gif/DacTran-gif/00c509b9a25b42a0d9c1f418ded94c9202c024d6/assets/can-tho-still.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/DacTran-gif/DacTran-gif/00c509b9a25b42a0d9c1f418ded94c9202c024d6/assets/a-day-in-can-tho.svg" alt="A Day in Cần Thơ — Cái Răng floating market at sunrise, Cần Thơ Bridge at sunset and the lotus lights of Ninh Kiều at night.">
+  <img width="100%" src="https://raw.githubusercontent.com/DacTran-gif/DacTran-gif/00c509b9a25b42a0d9c1f418ded94c9202c024d6/assets/a-day-in-can-tho.svg" alt="A Day in Can Tho — Cái Răng floating market at sunrise, Can Tho Bridge at sunset and the lotus lights of Ninh Kiều at night.">
 </picture>
 
 <p align="center">
-  📍 <strong>Cần Thơ, Vietnam 🇻🇳</strong><br>
+  📍 <strong>Can Tho, Vietnam</strong> <img src="./assets/flag-vn.svg" width="21" height="14" alt="Flag of Vietnam"><br>
   <em>Where my journey began and where my heart belongs.</em>
 </p>
