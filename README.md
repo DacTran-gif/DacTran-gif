@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./assets/campus-journey.svg" alt="Maxwell Tran — Business Analysis, Digital Marketing and GMBA. From FPT University in Ho Chi Minh City to Tunghai University in Taichung.">
+  <img width="100%" src="https://raw.githubusercontent.com/DacTran-gif/DacTran-gif/75d7554b666b8b46bd8f2b1b22a4621420b88a9d/assets/campus-journey.svg" alt="Maxwell Tran — Business Analysis, Digital Marketing and GMBA. From FPT University in Ho Chi Minh City to Tunghai University in Taichung.">
 </p>
 
 <h1 align="center">Hi, I'm Tran Dang Minh Dac 👋</h1>
