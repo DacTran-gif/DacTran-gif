@@ -18,13 +18,12 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" width="40%" src="./assets/marketing.svg" alt="Animated example of a marketing dashboard using sample data">
+<img align="right" width="32%" src="./assets/marketing.svg" alt="Animated example of a marketing dashboard using sample data">
 
-- 🎓 Currently pursuing a **Global MBA at Tunghai University, Taiwan** 🇹🇼
-- 📚 Background in **Digital Marketing at FPT University, Vietnam** 🇻🇳
-- 👨‍💻 All of my projects are available at <https://github.com/DacTran-gif?tab=repositories>
-- 📫 Contact me at [dactran2405@gmail.com](mailto:dactran2405@gmail.com)
-
+🎓 Currently pursuing a **Global MBA at Tunghai University, Taiwan** 🇹🇼<br><br>
+📚 Background in **Digital Marketing at FPT University, Vietnam** 🇻🇳<br><br>
+👨‍💻 All of my projects are available at [GitHub](https://github.com/DacTran-gif?tab=repositories)<br><br>
+📫 Contact me at [dactran2405@gmail.com](mailto:dactran2405@gmail.com)
 <br clear="right">
 
 ## 🛠️ Languages and Tools
