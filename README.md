@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:082F67,100:2588DE&height=185&section=header&text=Maxwell%20Tran&fontColor=FFFFFF&fontSize=52&fontAlignY=36&desc=BUSINESS%20ANALYSIS%20%20%2F%20%20DIGITAL%20MARKETING&descSize=15&descAlignY=57&animation=fadeIn" alt="Maxwell Tran">
+  <img width="100%" src="./assets/campus-journey.svg" alt="Maxwell Tran — Business Analysis, Digital Marketing and GMBA. From FPT University in Ho Chi Minh City to Tunghai University in Taichung.">
 </p>
 
 <h1 align="center">Hi, I'm Tran Dang Minh Dac 👋</h1>
