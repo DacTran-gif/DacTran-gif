@@ -67,6 +67,14 @@
 
 ---
 
-<h3 align="center">💡 Turning data into actionable business insights.</h3>
-<img width="100%" src="./assets/can-tho.svg" alt="Cần Thơ Bridge at sunset over the Hậu River, with a fruit boat inspired by Cái Răng floating market">
-<p align="center"><em>Born and raised in Cần Thơ, in the heart of Vietnam’s Mekong Delta.</em></p>
+<h3 align="center">From the Mekong Delta to the world, driven by curiosity and guided by data.</h3>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/can-tho-still.svg">
+  <img width="100%" src="./assets/a-day-in-can-tho.svg" alt="A Day in Cần Thơ — Cái Răng floating market at sunrise, Cần Thơ Bridge at sunset and the lotus lights of Ninh Kiều at night.">
+</picture>
+
+<p align="center">
+  📍 <strong>Cần Thơ, Vietnam 🇻🇳</strong><br>
+  <em>Where my journey began and where my heart belongs.</em>
+</p>
