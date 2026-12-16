@@ -2,7 +2,7 @@
 <title id="title">A Day in Cần Thơ</title>
 <desc id="desc">From morning at Cái Răng floating market to sunset on the Hậu River and lotus lights on Ninh Kiều pedestrian bridge.</desc>
 <style>
-.sunset{opacity:1}.night{opacity:0}
+.sunset,.night{opacity:0}
 @media(prefers-reduced-motion:no-preference){
 .sunset{animation:dusk 36s infinite}
 .night{animation:night 36s infinite}
@@ -19,7 +19,6 @@
 .wing{animation:flap 1.3s ease-in-out infinite alternate}
 .traffic{animation:traffic 12s linear infinite}
 }
-@media(prefers-reduced-motion:reduce){.sunset{opacity:1}}
 @keyframes dusk{0%,25%,65%,100%{opacity:0}30.556%,59%{opacity:1}}
 @keyframes night{0%,52.778%,100%{opacity:0}58.333%,83.333%{opacity:1}}
 @keyframes sail{0%,24%,100%{transform:translateX(80px)}63%,80%{transform:translateX(-135px)}}
