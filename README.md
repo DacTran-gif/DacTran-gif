@@ -70,8 +70,8 @@
 <h3 align="center">From the Mekong Delta to the world, driven by curiosity and guided by data.</h3>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/DacTran-gif/DacTran-gif/main/assets/can-tho-still.svg?v=8657c810">
-  <img width="100%" src="https://raw.githubusercontent.com/DacTran-gif/DacTran-gif/main/assets/a-day-in-can-tho.svg?v=b0546526" alt="A Day in Cần Thơ — Cái Răng floating market at sunrise, Cần Thơ Bridge at sunset and the lotus lights of Ninh Kiều at night.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/DacTran-gif/DacTran-gif/00c509b9a25b42a0d9c1f418ded94c9202c024d6/assets/can-tho-still.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/DacTran-gif/DacTran-gif/00c509b9a25b42a0d9c1f418ded94c9202c024d6/assets/a-day-in-can-tho.svg" alt="A Day in Cần Thơ — Cái Răng floating market at sunrise, Cần Thơ Bridge at sunset and the lotus lights of Ninh Kiều at night.">
 </picture>
 
 <p align="center">
