@@ -22,10 +22,7 @@
 
 - 🎓 Currently pursuing a **Global MBA at Tunghai University, Taiwan** 🇹🇼
 - 📚 Background in **Digital Marketing at FPT University, Vietnam** 🇻🇳
-- 🎯 Aspiring **Business Analyst** interested in marketing analytics
-- 🌱 Currently learning **Python and R**
-- 🗄️ Studied **SQL fundamentals with MySQL**
-- 🤖 Exploring AI-assisted coding and automation
+- 👨‍💻 All of my projects are available at <https://github.com/DacTran-gif?tab=repositories>
 - 📫 Contact me at [dactran2405@gmail.com](mailto:dactran2405@gmail.com)
 
 <br clear="right">
