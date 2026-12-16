@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Hi, I'm Tran Dang Minh Dac 👋</h1>
-<h3 align="center">Aspiring Business Analyst | Digital Marketing</h3>
+<h3 align="center">Aspiring Business Analyst | GMBA Candidate | Digital Marketing</h3>
 <p align="center">🎓 FPT University | Tunghai University</p>
 
 <p align="center">
@@ -17,7 +17,8 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 **BBA in Digital Marketing** · FPT University and Tunghai University
+- 🎓 Currently pursuing a **Global MBA at Tunghai University, Taiwan** 🇹🇼
+- 📚 Background in **Digital Marketing at FPT University, Vietnam** 🇻🇳
 - 🎯 Aspiring **Business Analyst** interested in marketing analytics
 - 🌱 Currently learning **Python and R**
 - 🗄️ Studied **SQL fundamentals with MySQL**
