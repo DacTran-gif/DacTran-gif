@@ -75,6 +75,6 @@
 </picture>
 
 <p align="center">
-  📍 <strong>Can Tho, Vietnam</strong>&nbsp;<img src="./assets/flag-vn.svg" width="15" height="10" alt="Flag of Vietnam"><br>
+  📍 <a href="https://www.tiktok.com/@thankbao_2k5/video/7549437845769932040?is_from_webapp=1&amp;sender_device=pc" title="Watch on TikTok"><strong>Can Tho, Vietnam</strong></a>&nbsp;<img src="./assets/flag-vn.svg" width="15" height="10" alt="Flag of Vietnam"><br>
   <em>Where my journey began and where my heart belongs.</em>
 </p>
