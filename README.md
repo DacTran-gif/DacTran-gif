@@ -18,10 +18,10 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" width="32%" src="./assets/marketing.svg" alt="Animated example of a marketing dashboard using sample data">
+<img align="right" width="30%" src="./assets/marketing.svg" alt="Animated example of a marketing dashboard using sample data">
 
-🎓 Currently pursuing a **Global MBA at Tunghai University, Taiwan** <img src="./assets/flag-tw.svg" width="21" height="14" alt="Flag of Taiwan"><br><br>
-📚 Background in **Digital Marketing at FPT University, Vietnam** <img src="./assets/flag-vn.svg" width="21" height="14" alt="Flag of Vietnam"><br><br>
+🎓 Currently pursuing a **Global MBA at Tunghai University, Taiwan**&nbsp;<img src="./assets/flag-tw.svg" width="15" height="10" alt="Flag of Taiwan"><br><br>
+📚 Background in **Digital Marketing at FPT University, Vietnam**&nbsp;<img src="./assets/flag-vn.svg" width="15" height="10" alt="Flag of Vietnam"><br><br>
 👨‍💻 All of my projects are available at [GitHub](https://github.com/DacTran-gif?tab=repositories)<br><br>
 📫 Contact me at [dactran2405@gmail.com](mailto:dactran2405@gmail.com)
 <br clear="right">
@@ -75,6 +75,6 @@
 </picture>
 
 <p align="center">
-  📍 <strong>Can Tho, Vietnam</strong> <img src="./assets/flag-vn.svg" width="21" height="14" alt="Flag of Vietnam"><br>
+  📍 <strong>Can Tho, Vietnam</strong>&nbsp;<img src="./assets/flag-vn.svg" width="15" height="10" alt="Flag of Vietnam"><br>
   <em>Where my journey began and where my heart belongs.</em>
 </p>
