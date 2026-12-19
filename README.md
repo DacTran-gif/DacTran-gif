@@ -55,8 +55,8 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 710px)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=DacTran-gif&card_width=463">
-    <img height="182" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DacTran-gif&card_width=320"></picture>&#x3000;<img height="182" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=DacTran-gif&show_icons=true&line_height=27">
+    <source media="(max-width: 710px)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=DacTran-gif&layout=compact&card_width=372&langs_count=6">
+    <img height="170" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DacTran-gif&layout=compact&card_width=300&langs_count=6"></picture>&#x3000;<img height="170" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=DacTran-gif&show_icons=true&line_height=27">
 </p>
 <p align="center">
   <picture>
