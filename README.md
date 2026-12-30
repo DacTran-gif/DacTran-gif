@@ -3,7 +3,12 @@
 </p>
 
 <h1 align="center">Hi, I'm Tran Dang Minh Dac 👋</h1>
-<p align="center"><img width="540" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1800&color=2784DA&center=true&vCenter=true&width=540&lines=Exploring+Python%2C+R+and+SQL;Analyzing+customer+journeys;Turning+data+into+business+insights" alt="Exploring Python, R and SQL for marketing analytics"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/DacTran-gif/DacTran-gif/017c03f185942b8ec3089faf5b87a5ea6b4411ab/assets/intro-still.svg">
+    <img width="540" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1800&color=2784DA&center=true&vCenter=true&width=540&lines=Exploring+Python%2C+R+and+SQL;Analyzing+customer+journeys;Turning+data+into+business+insights" alt="Exploring Python, R and SQL for marketing analytics">
+  </picture>
+</p>
 <h3 align="center">Aspiring Business Analyst | GMBA Candidate | Digital Marketing</h3>
 <p align="center">🎓 FPT University | Tunghai University</p>
 
@@ -55,8 +60,8 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 710px)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=DacTran-gif&layout=compact&card_width=384&langs_count=20">
-    <img align="center" alt="Most used languages" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=DacTran-gif&layout=compact&card_width=310&langs_count=20"></picture>&#x3000;<img align="center" height="170" alt="GitHub statistics" src="https://github-readme-stats-fast.vercel.app/api?username=DacTran-gif&show_icons=true&line_height=27">
+    <source media="(max-width: 710px), (min-width: 768px) and (max-width: 1099px)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=DacTran-gif&layout=compact&card_width=384&langs_count=20">
+    <img alt="Most used languages" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=DacTran-gif&layout=compact&card_width=310&langs_count=20"></picture>&#x3000;<img height="170" alt="GitHub statistics" src="https://github-readme-stats-fast.vercel.app/api?username=DacTran-gif&show_icons=true&line_height=27">
 </p>
 <p align="center">
   <picture>
