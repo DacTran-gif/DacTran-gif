@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="50" viewBox="0 0 540 50" role="img" aria-labelledby="title">
+  <title id="title">Exploring Python, R and SQL for marketing analytics</title>
+  <style>
+    text { fill: #1769b0; }
+    @media (prefers-color-scheme: dark) { text { fill: #79c0ff; } }
+  </style>
+  <text x="270" y="32" text-anchor="middle" font-family="monospace" font-size="21">Exploring Python, R and SQL</text>
+</svg>
